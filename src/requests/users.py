@@ -8,8 +8,18 @@ async def get_user_info(client: VKClient, user_ids: List[str], fields: List[str]
         return []
 
     default_fields = [
-        "first_name", "last_name", "sex", "bdate", "city", "country", "photo_100", "photo_200",
-        "contacts", "education", "universities", "schools", "status", "relation"
+        'first_name', 'last_name', 'nickname', 'screen_name',
+        'sex', 'bdate', 'city', 'country', 'timezone',
+        'photo_max', 'photo_max_orig', 'has_mobile', 'contacts',
+        'education', 'universities', 'schools', 'status',
+        'last_seen', 'online', 'occupation', 'relation',
+        'personal', 'interests', 'music', 'movies', 'tv',
+        'books', 'games', 'about', 'quotes', 'can_post',
+        'can_see_all_posts', 'can_see_audio', 'can_write_private_message',
+        'site', 'status_audio', 'activities', 'career', 'military',
+        'followers_count', 'common_count', 'counters', 'verified',
+        'trending', 'friend_status', 'mutual', 'is_favorite',
+        'is_hidden_from_feed', 'is_no_index', 'is_service'
     ]
 
     params = {
