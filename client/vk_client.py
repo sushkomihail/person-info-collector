@@ -1,9 +1,5 @@
 import requests
-import time
-import json
-from datetime import datetime
-from typing import List, Dict, Any, Optional
-import logging
+from typing import Dict, Any, Optional
 import config
 
 
