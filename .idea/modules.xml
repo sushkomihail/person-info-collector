@@ -2,7 +2,7 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
-      <module fileurl="file://$PROJECT_DIR$/.idea/vk-user-info-collector.iml" filepath="$PROJECT_DIR$/.idea/vk-user-info-collector.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/person-info-collector.iml" filepath="$PROJECT_DIR$/.idea/person-info-collector.iml" />
     </modules>
   </component>
 </project>
